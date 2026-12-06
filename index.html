@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare a support answer with its policy, one claim at a time.">
+  <title>Grounded or not</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Grounded or not<span>.</span></h1>
+      <p>Check each claim in a support answer against the policy that should back it up.</p>
+    </header>
+    <div class="workspace">
+      <form id="checker">
+        <div class="section-head">
+          <h2>Policy &amp; answer</h2>
+          <label class="picker">Example <select id="example"></select></label>
+        </div>
+        <label for="reference">Reference policy</label>
+        <textarea id="reference" rows="4" required></textarea>
+        <label for="answer">AI answer</label>
+        <textarea id="answer" rows="3" required></textarea>
+        <details id="required-panel">
+          <summary>Required facts <small>(optional)</small></summary>
+          <label for="required">One policy fact per line</label>
+          <textarea id="required" rows="2"></textarea>
+        </details>
+        <button type="submit">Check answer <span aria-hidden="true">→</span></button>
+        <p id="error" role="alert" hidden></p>
+      </form>
+      <section class="report" aria-labelledby="report-title">
+        <div class="section-head"><h2 id="report-title">Claim verdicts</h2><span id="count"></span></div>
+        <p id="status" role="status" class="sr-only"></p>
+        <ol id="claims"></ol>
+        <section id="coverage" hidden><h3>Required facts</h3><ul id="facts"></ul></section>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to check an answer in your browser, or run the CLI from the repository.</noscript>
+    <footer><span>Runs locally in your browser.</span><a href="https://github.com/pavanbandikatla190-code/grounded-or-not">Source &amp; tests ↗</a></footer>
+  </main>
+</body>
+</html>
