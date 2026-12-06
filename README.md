@@ -1,6 +1,6 @@
 # Grounded or not
 
-A small, deterministic checker for support replies. Give it an English policy and an AI answer. It returns a verdict for each claim and quotes the policy wherever it finds support or a direct contradiction. [Try the browser demo](https://pavanbandikatla190-code.github.io/grounded-or-not/).
+A small, deterministic checker for support replies. Give it an English policy and an AI answer. It returns a verdict for each claim and quotes the policy wherever it finds support or a direct contradiction. [Try the browser demo](https://pavanbandikatla.github.io/grounded-or-not/).
 
 ## Run it
 
